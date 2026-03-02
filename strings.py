@@ -1,2 +1,3 @@
-c="hello"
-print(c)
+d="hello"
+
+print(d)
