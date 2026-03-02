@@ -1,3 +1,4 @@
-d="hello"
+s="hello"
 
-print(d)
+print(s)
+
